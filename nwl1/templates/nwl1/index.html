@@ -1,0 +1,45 @@
+{% extends 'nwl1/base.html' %}
+
+{% block content %}
+								<section>
+									<header class="major">
+										<h2>Choose Your Class!</h2>
+									</header>
+
+									<div class="container">
+										<div class="box">
+											<span></span>
+											<div class="content">
+											<h3><a href="{% url 'nwl1:12thHome' %}">Class 12th</a></h3>
+											<p>Practice problems, step‑by‑step solutions, and past‑paper drills to strengthen concepts.</p>
+											<a href="{% url 'nwl1:12thHome' %}" style=" box-shadow: none;">Read More</a>
+											</div>
+										</div>
+										<div class="box">
+											<span></span>
+											<div class="content">
+											<h3><a href="{% url 'nwl1:11thHome' %}">Class 11th</a></h3>
+											<p>Practice problems, step‑by‑step solutions, and past‑paper drills to strengthen concepts.</p>
+											<a href="{% url 'nwl1:11thHome' %}" style=" box-shadow: none;">Read More</a>
+											</div>
+										</div>
+										<div class="box">
+											<span></span>
+											<div class="content">
+											<h3><a href="{% url 'nwl1:10thHome' %}">Class 10th</a></h3>
+											<p>Clear explanations, experiment summaries, and topic question banks for exam prep.</p>
+											<a href="{% url 'nwl1:10thHome' %}" style="border: none; box-shadow: none;">Read More</a>
+											</div>
+										</div>
+										<div class="box">
+											<span></span>
+											<div class="content">
+											<h3><a href="{% url 'nwl1:9thHome' %}">Class 9th</a></h3>
+											<p>Clear explanations, experiment summaries, and topic question banks for exam prep.</p>
+											<a href="{% url 'nwl1:9thHome' %}" style="border: none; box-shadow: none;">Read More</a>
+											</div>
+										</div>
+									</div>
+
+								</section>
+{% endblock content %}
