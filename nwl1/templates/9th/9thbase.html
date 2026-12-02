@@ -1,0 +1,167 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="theme-color" content="#2c3e50">
+	<meta name="description" content="{% block meta_description %}Notebook Work Library{% endblock %}">
+	<title>Notebook Work Library</title>
+	<link rel="stylesheet" href="{% static 'nwl1/assets/css/main.css' %}">
+	<link rel="manifest" href="manifest.json">
+
+
+	<!-- Google tag (gtag.js) -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-1Z8ES7LDYL"></script>
+	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+		gtag('config', 'G-1Z8ES7LDYL');
+	</script>
+	<!-- Google Tag Manager -->
+	<script>
+		(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+		new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+		j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+		'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+		})(window,document,'script','dataLayer','GTM-597CBPND');
+	</script>
+	<!-- End Google Tag Manager -->
+</head>
+<body class="{% block body_class %}is-preload theme-dark{% endblock %}">
+	<!-- Google Tag Manager (noscript) -->
+	<noscript>
+		<iframe src="https://www.googletagmanager.com/ns.html?id=GTM-597CBPND"
+			height="0" width="0" style="display:none;visibility:hidden"></iframe>
+	</noscript>
+	<!-- End Google Tag Manager (noscript) -->
+
+	<div id="wrapper">
+		<div id="main">
+			<div class="inner">
+				<header id="header">
+
+						<a href="9thHome.html" class="logo"><strong>Notebook Work Library</strong></a>
+
+				</header>
+
+
+			</div>
+		</div>
+{% block content %}{% endblock %}
+		<div id="sidebar">
+			<div class="inner">
+				<nav id="menu">
+					<header class="major">
+						<h2>Menu</h2>
+					</header>
+					<ul>
+
+							<li><a href="{% url '9thHome' %}">Home</a></li>
+							<li><a href="{% url 'Maths' %}">Maths</a></li>
+							<li><a href="{% url 'Science' %}">Science</a></li>
+							<li><a href="{% url 'SST' %}">SST</a></li>
+							<li><a href="{% url 'English Lit' %}">English Lit</a></li>
+							<li><a href="{% url 'English Lang' %}">English Lang</a></li>
+							<li><a href="{% url 'Hindi Lit' %}">Hindi Lit</a></li>
+							<li><a href="{% url 'Hindi Lang' %}">Hindi Lang</a></li>
+							<li><a href="{% url 'SCQPs' %}">School Done Papers</a></li>
+
+					</ul>
+				</nav>
+
+
+					<section>
+						<header class="major">
+							<h2>Get in touch</h2>
+						</header>
+						<p>Have a question or suggestion? Reach out at
+							<a href="mailto:hifzaankhandpsjkp.3270@gmail.com">hifzaankhandpsjkp.3270@gmail.com</a>
+							or call us and we'll respond promptly.</p>
+						<ul class="contact">
+							<li class="icon solid fa-envelope">
+								<a href="mailto:hifzaankhandpsjkp.3270@gmail.com">hifzaankhandpsjkp.3270@gmail.com</a>
+							</li>
+							<li class="icon solid fa-phone">7311140158</li>
+							<li class="icon solid fa-home">C-29 Kendriya Vihar colony<br>Jankipuram Lucknow, UP</li>
+						</ul>
+					</section>
+				</nav>
+
+				<footer id="footer">
+
+						<p class="copyright">&copy; Notebook Work Library. All rights reserved.
+							Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
+
+				</footer>
+			</div>
+		</div>
+	</div>
+
+	<script src="{% static 'nwl1/assets/js/jquery.min.js' %}"></script>
+	<script src="{% static 'nwl1/assets/js/browser.min.js' %}"></script>
+	<script src="{% static 'nwl1/assets/js/breakpoints.min.js' %}"></script>
+	<script src="{% static 'nwl1/assets/js/util.js' %}"></script>
+	<script src="{% static 'nwl1/assets/js/main.js' %}"></script>
+
+
+	<script>
+		let deferredPrompt;
+
+		window.addEventListener('beforeinstallprompt', (event) => {
+			event.preventDefault();
+			deferredPrompt = event;
+			const installButton = document.createElement('button');
+			installButton.textContent = 'Install App';
+			installButton.className = 'button big';
+			installButton.style.position = 'fixed';
+			installButton.style.bottom = '20px';
+			installButton.style.right = '20px';
+			installButton.style.zIndex = '1000';
+			installButton.addEventListener('click', async () => {
+				if (!deferredPrompt) return;
+				await deferredPrompt.prompt();
+				await deferredPrompt.userChoice;
+				deferredPrompt = null;
+				installButton.remove();
+			});
+			document.body.appendChild(installButton);
+		});
+
+		if ('serviceWorker' in navigator) {
+			window.addEventListener('load', () => {
+				navigator.serviceWorker.register('sw.js')
+					.catch((error) => console.error('Service Worker registration failed:', error));
+			});
+		}
+	</script>
+
+
+		<script async src="https://www.googletagmanager.com/gtag/js?id=G-M12Y8V1EF4"></script>
+		<script>
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+			gtag('config', 'G-M12Y8V1EF4');
+		</script>
+		<script type="module">
+			import { initializeApp } from "https://www.gstatic.com/firebasejs/12.7.0/firebase-app.js";
+			import { getAnalytics } from "https://www.gstatic.com/firebasejs/12.7.0/firebase-analytics.js";
+
+			const firebaseConfig = {
+				apiKey: "AIzaSyB60EauehMj2wYwbJ1JFpUkGMK77WgVMTg",
+				authDomain: "notebook-work-library.firebaseapp.com",
+				projectId: "notebook-work-library",
+				storageBucket: "notebook-work-library.firebasestorage.app",
+				messagingSenderId: "1014113484674",
+				appId: "1:1014113484674:web:595be7639727f02262599b",
+				measurementId: "G-8P2Q7XJHPV"
+			};
+
+			const app = initializeApp(firebaseConfig);
+			getAnalytics(app);
+		</script>
+
+</body>
+</html>
