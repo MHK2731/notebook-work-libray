@@ -59,16 +59,22 @@ class EleventhPageTests(TestCase):
             with self.subTest(page=page_path):
                 self.assertEqual(self.client.get(url).status_code, 200)
 
-    def test_pdf_is_served_as_pdf(self):
+    def test_missing_pdf_returns_404(self):
         url = reverse(
             "nwl1:11th-pdf",
             kwargs={"file_path": "Accountancy/accountancy recap.pdf"},
         )
 
-        response = self.client.get(url)
-        self.assertEqual(response.status_code, 200)
-        self.assertEqual(response["Content-Type"], "application/pdf")
-        response.close()
+        self.assertEqual(self.client.get(url).status_code, 404)
+
+    def test_accountancy_pages_do_not_link_to_missing_pdfs(self):
+        for page_path in ("Accountancy.html", "acc.html"):
+            with self.subTest(page=page_path):
+                response = self.client.get(
+                    reverse("nwl1:11th-page", kwargs={"page_path": page_path})
+                )
+                self.assertEqual(response.status_code, 200)
+                self.assertNotContains(response, "/11th/files/pdf/")
 
     def test_pdf_route_rejects_traversal(self):
         response = self.client.get("/11th/files/pdf/%2E%2E%2Fsettings.py")
@@ -98,15 +104,21 @@ class RemainingGradePageTests(TestCase):
                 with self.subTest(grade=grade, page=page_path):
                     self.assertEqual(self.client.get(url).status_code, 200)
 
-    def test_twelfth_pdf_is_served_as_pdf(self):
+    def test_missing_twelfth_pdf_returns_404(self):
         url = reverse(
             "nwl1:12th-pdf",
             kwargs={"file_path": "Accountancy/accountancy recap.pdf"},
         )
-        response = self.client.get(url)
-        self.assertEqual(response.status_code, 200)
-        self.assertEqual(response["Content-Type"], "application/pdf")
-        response.close()
+        self.assertEqual(self.client.get(url).status_code, 404)
+
+    def test_twelfth_accountancy_pages_do_not_link_to_missing_pdfs(self):
+        for page_path in ("Accountancy.html", "acc.html"):
+            with self.subTest(page=page_path):
+                response = self.client.get(
+                    reverse("nwl1:12th-page", kwargs={"page_path": page_path})
+                )
+                self.assertEqual(response.status_code, 200)
+                self.assertNotContains(response, "/12th/files/pdf/")
 
     def test_twelfth_pdf_route_rejects_traversal(self):
         response = self.client.get("/12th/files/pdf/%2E%2E%2Fsettings.py")

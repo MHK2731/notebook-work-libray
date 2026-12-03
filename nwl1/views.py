@@ -184,7 +184,7 @@ def tenth_page(request, page_path):
 
 
 def tenth_pdf(request, file_path):
-    file_root = Path(__file__).resolve().parent / "templates" / "10th" / "PYQ"
+    file_root = Path(__file__).resolve().parent / "templates" / "nwl1" / "10th" / "PYQ"
     requested_path = PurePosixPath(file_path)
     if (
         requested_path.is_absolute()
