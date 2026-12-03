@@ -26,7 +26,7 @@
 		<title>Home</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="{% static 'nwl1/assets/css/main.css' %}" />
+		<link rel="stylesheet" href="{% static 'nwl1/assets/css/main.css' %}?v=7" />
 		<link rel="manifest" href="manifest.json">
 		<meta name="theme-color" content="#2c3e50">
 	</head>
@@ -189,6 +189,14 @@
 										<h2>Menu</h2>
 									</header>
 									<ul>
+										<li><a href="{% url 'nwl1:1stHome' %}">Class 1st</a></li>
+										<li><a href="{% url 'nwl1:2ndHome' %}">Class 2nd</a></li>
+										<li><a href="{% url 'nwl1:3rdHome' %}">Class 3rd</a></li>
+										<li><a href="{% url 'nwl1:4thHome' %}">Class 4th</a></li>
+										<li><a href="{% url 'nwl1:5thHome' %}">Class 5th</a></li>
+										<li><a href="{% url 'nwl1:6thHome' %}">Class 6th</a></li>
+										<li><a href="{% url 'nwl1:7thHome' %}">Class 7th</a></li>
+										<li><a href="{% url 'nwl1:8thHome' %}">Class 8th</a></li>
 										<li><a href="{% url 'nwl1:9thHome' %}">Class 9th</a></li>
 										<li><a href="{% url 'nwl1:10thHome' %}">Class 10th</a></li>
 										<li><a href="{% url 'nwl1:11thHome' %}">Class 11th</a></li>

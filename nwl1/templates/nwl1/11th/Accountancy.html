@@ -1,3 +1,4 @@
+{% load static %}
 <!DOCTYPE HTML>
 <!--
 	Editorial by HTML5 UP
@@ -25,7 +26,7 @@
 		<title>Home</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="stylesheet" href="{% static 'nwl1/assets/css/main.css' %}" />
 
 		<meta name="theme-color" content="#2c3e50">
 	</head>
@@ -64,7 +65,7 @@
 									</div>
 									
 									<span class="image object">
-										<img src="images/1.jpg" alt="" />
+										<img src="{% static 'nwl1/images/1.jpg' %}" alt="" />
 									</span>
 								</section>
 
@@ -81,65 +82,65 @@
 										<div class="box">
 											<span></span>
 											<div class="content">
-											<h3><a href="PDFs/Accountancy/accountancy recap.pdf">Recapitulation Sheet</a></h3>
+											<h3><a href="{% url 'nwl1:11th-pdf' 'Accountancy/accountancy recap.pdf' %}">Recapitulation Sheet</a></h3>
 											<p>Practice problems, step‑by‑step solutions, and past‑paper drills to strengthen concepts.</p>
-											<a href="PDFs/Accountancy/accountancy recap.pdf" style=" box-shadow: none;">Read More</a>
+											<a href="{% url 'nwl1:11th-pdf' 'Accountancy/accountancy recap.pdf' %}" style=" box-shadow: none;">Read More</a>
 											</div>
 										</div>
 										<div class="box">
 											<span></span>
 											<div class="content">
-											<h3><a href="PDFs/Accountancy/introduction to accounting.pdf">Chapter 1 </a></h3>
+											<h3><a href="{% url 'nwl1:11th-pdf' 'Accountancy/introduction to accounting.pdf' %}">Chapter 1 </a></h3>
 											<p>Practice problems, step‑by‑step solutions, and past‑paper drills to strengthen concepts.</p>
-											<a href="PDFs/Accountancy/introduction to accounting.pdf" style=" box-shadow: none;">Read More</a>
+											<a href="{% url 'nwl1:11th-pdf' 'Accountancy/introduction to accounting.pdf' %}" style=" box-shadow: none;">Read More</a>
 											</div>
 										</div>
 										<div class="box">
 											<span></span>
 											<div class="content">
-											<h3><a href="PDFs/Accountancy/chapter 1 worksheet.pdf">Chapter 1 Worksheet</a></h3>
+											<h3><a href="{% url 'nwl1:11th-pdf' 'Accountancy/ch-1 WA.pdf' %}">Chapter 1 Worksheet</a></h3>
 											<p>Practice problems, step‑by‑step solutions, and past‑paper drills to strengthen concepts.</p>
-											<a href="PDFs/Accountancy/chapter 1 worksheet.pdf" style=" box-shadow: none;">Read More</a>
+											<a href="{% url 'nwl1:11th-pdf' 'Accountancy/ch-1 WA.pdf' %}" style=" box-shadow: none;">Read More</a>
 											</div>
 										</div>
 										<div class="box">
 											<span></span>
 											<div class="content">
-											<h3><a href="PDFs/Accountancy/accounting principles.pdf">Accounting Principles</a></h3>
+											<h3><a href="{% url 'nwl1:11th-pdf' 'Accountancy/accounting principles.pdf' %}">Accounting Principles</a></h3>
 											<p>Practice problems, step‑by‑step solutions, and past‑paper drills to strengthen concepts.</p>
-											<a href="PDFs/Accountancy/accounting principles.pdf" style="border: none; box-shadow: none;">Read More</a>
+											<a href="{% url 'nwl1:11th-pdf' 'Accountancy/accounting principles.pdf' %}" style="border: none; box-shadow: none;">Read More</a>
 											</div>
 										</div>
 										<div class="box">
 											<span></span>
 											<div class="content">
-											<h3><a href="PDFs/Accountancy/basic accounting terms.pdf">Basic Accounting Terms</a></h3>
+											<h3><a href="{% url 'nwl1:11th-pdf' 'Accountancy/Basic accounting terms.pdf' %}">Basic Accounting Terms</a></h3>
 											<p>Practice problems, step‑by‑step solutions, and past‑paper drills to strengthen concepts.</p>
-											<a href="PDFs/Accountancy/basic accounting terms.pdf" style=" box-shadow: none;">Read More</a>
+											<a href="{% url 'nwl1:11th-pdf' 'Accountancy/Basic accounting terms.pdf' %}" style=" box-shadow: none;">Read More</a>
 											</div>
 										</div>
 										<div class="box">
 											<span></span>
 											<div class="content">
-											<h3><a href="PDFs/Accountancy/basis of accounting.pdf">Basis of Accounting</a></h3>
+											<h3><a href="{% url 'nwl1:11th-pdf' 'Accountancy/Basis of accounting.pdf' %}">Basis of Accounting</a></h3>
 											<p>Practice problems, step‑by‑step solutions, and past‑paper drills to strengthen concepts.</p>
-											<a href="PDFs/Accountancy/basis of accounting.pdf" style="border: none; box-shadow: none;">Read More</a>
+											<a href="{% url 'nwl1:11th-pdf' 'Accountancy/Basis of accounting.pdf' %}" style="border: none; box-shadow: none;">Read More</a>
 											</div>
 										</div>
 										<div class="box">
 											<span></span>
 											<div class="content">
-											<h3><a href="PDFs/Accountancy/double entry system.pdf">Double Entry System</a></h3>
+											<h3><a href="{% url 'nwl1:11th-pdf' 'Accountancy/double entry system.pdf' %}">Double Entry System</a></h3>
 											<p>Practice problems, step‑by‑step solutions, and past‑paper drills to strengthen concepts.</p>
-											<a href="PDFs/Accountancy/double entry system.pdf" style=" box-shadow: none;">Read More</a>
+											<a href="{% url 'nwl1:11th-pdf' 'Accountancy/double entry system.pdf' %}" style=" box-shadow: none;">Read More</a>
 											</div>
 										</div>
 										<div class="box">
 											<span></span>
 											<div class="content">
-											<h3><a href="PDFs/Accountancy/accounting equations.pdf">Accounting Equations</a></h3>
+											<h3><a href="{% url 'nwl1:11th-pdf' 'Accountancy/accounting equations(2).pdf' %}">Accounting Equations</a></h3>
 											<p>Practice problems, step‑by‑step solutions, and past‑paper drills to strengthen concepts.</p>
-											<a href="PDFs/Accountancy/accounting equations.pdf" style="border: none; box-shadow: none;">Read More</a>
+											<a href="{% url 'nwl1:11th-pdf' 'Accountancy/accounting equations(2).pdf' %}" style="border: none; box-shadow: none;">Read More</a>
 											</div>
 										</div>
 			
@@ -258,66 +259,66 @@
 										<h2>Menu</h2>
 									</header>
 									<ul>
-										<li><a href="11th Home.html">Home</a></li>
-										<li><a href="English.html">English</a></li>
+										<li><a href="{% url 'nwl1:11thHome' %}">Home</a></li>
+										<li><a href="{% url 'nwl1:11th-page' 'English.html' %}">English</a></li>
 										<li>
 											<span class="opener">PCB</span>
 											<ul>
-												<li><a href="Physics.html">Physics</a></li>
-												<li><a href="Chemistry.html">Chemistry </a></li>
-												<li><a href="Biology.html">Biology</a></li>
+												<li><a href="{% url 'nwl1:11th-page' 'Physics.html' %}">Physics</a></li>
+												<li><a href="{% url 'nwl1:11th-page' 'Chemistry.html' %}">Chemistry </a></li>
+												<li><a href="{% url 'nwl1:11th-page' 'Biology.html' %}">Biology</a></li>
 												
 											</ul>
 										</li>
 										<li>
 											<span class="opener">PCM</span>
 											<ul>
-												<li><a href="Physics.html">Physics</a></li>
-												<li><a href="Chemistry.html">Chemistry </a></li>
-												<li><a href="Maths.html">Maths</a></li>
+												<li><a href="{% url 'nwl1:11th-page' 'Physics.html' %}">Physics</a></li>
+												<li><a href="{% url 'nwl1:11th-page' 'Chemistry.html' %}">Chemistry </a></li>
+												<li><a href="{% url 'nwl1:11th-page' 'Maths.html' %}">Maths</a></li>
 												
 											</ul>
 										</li>
 										<li>
 											<span class="opener">Commerce</span>
 											<ul>
-												<li><a href="acc.html">Accountancy</a></li>
-												<li><a href="Business Studies.html">Business Studies</a></li>
-												<li><a href="Micro Economics.html">Micro Economics</a></li>
-												<li><a href="Statistical Economics.html">Statistical Economics</a></li>
+												<li><a href="{% url 'nwl1:11th-page' 'acc.html' %}">Accountancy</a></li>
+												<li><a href="{% url 'nwl1:11th-page' 'Business Studies.html' %}">Business Studies</a></li>
+												<li><a href="{% url 'nwl1:11th-page' 'Micro Economics.html' %}">Micro Economics</a></li>
+												<li><a href="{% url 'nwl1:11th-page' 'Statistical Economics.html' %}">Statistical Economics</a></li>
 												
 											</ul>
 										</li>
 										<li>
 											<span class="opener">Humanities</span>
 											<ul>
-												<li><a href="History.html">History</a></li>
-												<li><a href="Psychology.html">Psychology</a></li>
-												<li><a href="Economics.html">Economics</a></li>
-												<li><a href="Political Science.html">Political Science</a></li>
+												<li><a href="{% url 'nwl1:11th-page' 'History.html' %}">History</a></li>
+												<li><a href="{% url 'nwl1:11th-page' 'Psychology.html' %}">Psychology</a></li>
+												<li><a href="{% url 'nwl1:11th-page' 'Economics.html' %}">Economics</a></li>
+												<li><a href="{% url 'nwl1:11th-page' 'Political Science.html' %}">Political Science</a></li>
 												
 											</ul>
 										</li>
 										<li>
 											<span class="opener">Optional Subjects</span>
 											<ul>
-												<li><a href="Maths.html">Mathematics</a></li>
-												<li><a href="Computer Science.html">Computer Science</a></li>
-												<li><a href="Hindi.html">Hindi Core</a></li>
-												<li><a href="Psychology.html">Psychology</a></li>
-												<li><a href="Entrepreneurship.html">Entrepreneurship</a></li>
-												<li><a href="Physical Activity Trainer.html">Physical Activity Trainer</a></li>
-												<li><a href="Legal Studies.html">Legal Studies</a></li>
-												<li><a href="Economics.html">Economics</a></li>
+												<li><a href="{% url 'nwl1:11th-page' 'Maths.html' %}">Mathematics</a></li>
+												<li><a href="{% url 'nwl1:11th-page' 'Computer Science.html' %}">Computer Science</a></li>
+												<li><a href="{% url 'nwl1:11th-page' 'Hindi.html' %}">Hindi Core</a></li>
+												<li><a href="{% url 'nwl1:11th-page' 'Psychology.html' %}">Psychology</a></li>
+												<li><a href="{% url 'nwl1:11th-page' 'Entrepreneurship.html' %}">Entrepreneurship</a></li>
+												<li><a href="{% url 'nwl1:11th-page' 'Physical Activity Trainer.html' %}">Physical Activity Trainer</a></li>
+												<li><a href="{% url 'nwl1:11th-page' 'Legal Studies.html' %}">Legal Studies</a></li>
+												<li><a href="{% url 'nwl1:11th-page' 'Economics.html' %}">Economics</a></li>
 											</ul>
 										</li>
 										<li>
 											<span class="opener">Skill Subjects</span>
 											<ul>
-												<li><a href="Artificial Intelligence.html">Artificial Intelligence</a></li>
-												<li><a href="Data Science.html">Data Science</a></li>
-												<li><a href="Multimedia.html">Multimedia</a></li>
-												<li><a href="Banking.html">Banking</a></li>
+												<li><a href="{% url 'nwl1:11th-page' 'Artificial Intelligence.html' %}">Artificial Intelligence</a></li>
+												<li><a href="{% url 'nwl1:11th-page' 'Data Science.html' %}">Data Science</a></li>
+												<li><a href="{% url 'nwl1:11th-page' 'Multimedia.html' %}">Multimedia</a></li>
+												<li><a href="{% url 'nwl1:11th-page' 'Banking.html' %}">Banking</a></li>
 																
 
 											</ul>
@@ -338,15 +339,15 @@
 								</header>
 								<div class="mini-posts">
 									<article>
-										<a href="#" class="image"><img src="images/pic07.jpg" alt="" /></a>
+										<a href="#" class="image"><img src="{% static 'nwl1/images/pic07.jpg' %}" alt="" /></a>
 										<p>Short updates and recent additions from the notebook library.</p>
 									</article>
 									<article>
-										<a href="#" class="image"><img src="images/pic08.jpg" alt="" /></a>
+										<a href="#" class="image"><img src="{% static 'nwl1/images/pic08.jpg' %}" alt="" /></a>
 										<p>Short updates and recent additions from the notebook library.</p>
 									</article>
 									<article>
-										<a href="#" class="image"><img src="images/pic09.jpg" alt="" /></a>
+										<a href="#" class="image"><img src="{% static 'nwl1/images/pic09.jpg' %}" alt="" /></a>
 										<p>Short updates and recent additions from the notebook library.</p>
 									</article>
 								</div> 
@@ -379,11 +380,11 @@
 			</div>
 
 		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
+			<script src="{% static 'nwl1/assets/js/jquery.min.js' %}"></script>
+			<script src="{% static 'nwl1/assets/js/browser.min.js' %}"></script>
+			<script src="{% static 'nwl1/assets/js/breakpoints.min.js' %}"></script>
+			<script src="{% static 'nwl1/assets/js/util.js' %}"></script>
+			<script src="{% static 'nwl1/assets/js/main.js' %}"></script>
 		<script type="module">
   // Import the functions you need from the SDKs you need
   import { initializeApp } from "https://www.gstatic.com/firebasejs/12.7.0/firebase-app.js";
